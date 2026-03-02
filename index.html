@@ -50,7 +50,19 @@ html, body {
   letter-spacing: 0.06em;
   color: rgba(136, 136, 170, 0.6);
   z-index: 9999;
-  pointer-events: none;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+}
+#copyright a {
+  color: rgba(136, 136, 170, 0.6);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+#copyright a:hover {
+  color: rgba(136, 136, 170, 0.9);
 }
 
 /* ===== STARFIELD ===== */
@@ -450,7 +462,7 @@ html, body {
 </div>
 
 <!-- COPYRIGHT -->
-<div id="copyright">&copy; 2026 kumakana</div>
+<div id="copyright"><span>&copy; 2026</span><span>·</span><a href="https://kanacle.com" target="_blank" rel="noopener noreferrer">kanacle.com</a></div>
 
 <!-- EFFECT LAYER -->
 <canvas id="fx-canvas"></canvas>
